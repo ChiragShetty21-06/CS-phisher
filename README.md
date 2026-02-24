@@ -1,86 +1,63 @@
-# Chirag-Phisher (Educational Fork)
+# CS-phisher
 
-⚠️ **DISCLAIMER – EDUCATIONAL USE ONLY**
+<p align="center">A beginners friendly, Automated phishing tool with 30+ templates.</p>
 
-This project is a **modified educational fork** created for **academic learning and cybersecurity awareness**.
+##
 
-It is intended **only** to demonstrate:
+<h3><p align="center">Disclaimer</p></h3>
 
-- How phishing attacks technically work
-- How attackers design fake login flows
-- Why users must be cautious online
-- How developers and security teams can **detect and prevent phishing**
+<i>Any actions and or activities related to <b>CS-phisher</b> is solely your responsibility. The misuse of this toolkit can result in <b>criminal charges</b> brought against the persons in question. <b>The contributors will not be held responsible</b> in the event any criminal charges be brought against any individuals misusing this toolkit to break the law.
 
-❌ This project must **NOT** be used for:
+<b>This toolkit contains materials that can be potentially damaging or dangerous for social media</b>. Refer to the laws in your province/country before accessing, using,or in any other way utilizing this in a wrong way.
 
-- Real-world attacks
-- Unauthorized access
-- Data theft
-- Harassment or fraud
+<b>This Tool is made for educational purposes only!</b>. Do not attempt to violate the law with anything contained here. <b>If this is your intention, then Get the hell out of here</b>!
 
-Any misuse of this project is **strictly prohibited** and is the **sole responsibility of the user**.
+It only demonstrates "how phishing works". <b>You shall not misuse the information to gain unauthorized access to someones social media</b>. However you may try out this at your own risk. LOL</i>
 
----
+##
 
-## 👤 Maintainer
+### Features
 
-- **Name:** Chirag Shetty
-- **Role:** Student / Software Engineer (Intern)
-- **Purpose:** Academic & learning project
+- Latest and updated login pages.
+- Masked URL support - [http only]
+- Beginners friendly
+- Tunneling options
+  - Localhost (visit 127.0.0.1:8080)
+  - Cloudflare (default, automated and undetected)
 
----
+### Installation
 
-## 📌 Project Background
+#### Just, Clone this repository -
 
-This repository is a **learning-based fork** of an open-source phishing simulation tool.
+```
+git clone https://github.com/ChiragShetty21-06/CS-phisher.git
+```
 
-All **core logic and original concept credit** goes to the original author.  
-My contributions focus on:
+#### Change to cloned directory -
 
-- Code understanding
-- Minor customization
-- Documentation clarity
-- Educational presentation
+```
+cd CS-phisher
+```
 
----
+#### Follow the Commands here
 
-## 🎯 Learning Objectives
+```
+chmod 777 CS-phisher.sh
+```
 
-- Understand phishing attack vectors
-- Learn how fake login pages are structured
-- Study tunneling concepts (localhost & cloud)
-- Improve awareness of social engineering attacks
-- Strengthen defensive cybersecurity knowledge
+```
+sudo bash CS-phisher.sh
+```
 
----
+- ### Dependencies
 
-## 🧪 Usage (Academic Demo Only)
+**`CS-phisher`** requires following programs to run properly [installed automatically]-
 
-This project should be used:
+- `php`
+- `wget`
+- `curl`
+- `git`
 
-- In **offline / controlled lab environments**
-- For **presentations or demos**
-- To explain **how phishing works**, not to perform it
-
----
-
-## 📜 License
-
-This project follows the original open-source license.  
-The license file is kept **unchanged** to respect original authorship.
-
----
-
-## 🙏 Credits
-
-- Original Author & Contributors
-- Open-source cybersecurity community
-
----
-
-## 🚨 Final Warning
-
-If your intention is **anything illegal or unethical**,  
-**DO NOT use this project.**
-
-Cybersecurity knowledge must be used to **protect**, not harm.
+> All the dependencies will be installed automatically when you run `CS-phisher` for the first time.
+>
+> Supported Platform : **`Termux[on android]`**, **`Ubuntu/Debian/Kali/Parrot`**, **`Arch Linux/Manjaro`**, **`Fedora`**
